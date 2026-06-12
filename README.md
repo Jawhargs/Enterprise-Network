@@ -26,8 +26,8 @@ The goal of this lab is to demonstrate practical networking skills including VLA
 | VLAN    | Description               | Réseau         |
 | ------- | ------------------------- | -------------  |
 | VLAN 10 | LAN                       | 192.168.0.0/25 |
-| VLAN 20 | WLAN                      | 10.10.0.0/24   |
-| VLAN 30 | VoIP                      | 172.16.0.0/26  |
+| VLAN 20 | WLAN                      | 10.10.0.0/25   |
+| VLAN 30 | VoIP                      | 172.16.0.0/25  |
 ## Technologies Used
 -Switching :
 VLAN
